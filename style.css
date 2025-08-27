@@ -1,0 +1,139 @@
+/* ======== ESTILO GERAL ======== */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #fff8f0;
+    color: #4b2e1a;
+    margin: 0;
+    padding: 0;
+    background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+    background-size: cover;
+}
+
+h1, h2 {
+    font-family: 'Georgia', serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ======== CABEÇALHO ======== */
+header {
+    background: linear-gradient(135deg, #8b4513, #d2691e);
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 5px solid #cdaa7d;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ======== BOTÕES DE ACESSIBILIDADE ======== */
+.acessibilidade button {
+    margin: 0 5px;
+    padding: 5px 10px;
+    background-color: #f4d03f;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.acessibilidade button:hover {
+    background-color: #f1c40f;
+}
+
+/* ======== SEÇÕES ======== */
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #deb887;
+}
+
+section img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+/* ======== FORMULÁRIO ======== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 8px;
+    border: 2px solid #deb887;
+    border-radius: 5px;
+}
+
+button[type="submit"] {
+    background-color: #8b4513;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button[type="submit"]:hover {
+    background-color: #a0522d;
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+    background: #8b4513;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* ======== MODO ALTO CONTRASTE ======== */
+body.alto-contraste {
+    background-color: black !important;
+    color: yellow !important;
+}
+
+body.alto-contraste header,
+body.alto-contraste footer {
+    background-color: black !important;
+    color: yellow !important;
+}
+
+body.alto-contraste a {
+    color: cyan !important;
+}
+
+body.alto-contraste section {
+    background: black !important;
+    border-color: yellow !important;
+}

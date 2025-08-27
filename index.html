@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Site oficial da dupla sertaneja Os Irmãos" /> 
+    <link rel="stylesheet" href="style.css">
+
+    <title>Os Irmãos - Dupla Sertaneja</title>
+   
+</head>
+
+<body>
+    <header>
+        <h1>🎵 Os Irmãos</h1>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#agenda">Agenda</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="acessibilidade">
+            <button onclick="alterarFonte(1)">A+</button>
+            <button onclick="alterarFonte(-1)">A-</button>
+            <button onclick="toggleContraste()">Alto Contraste</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre a dupla</h2>
+            <img src="irmaos.jpg" alt="Foto do grupo Os Irmãos sorrindo no palco" />
+            <p>
+                Nós, "Os Irmãos", somos uma dupla sertaneja que encanta plateias em todo o Brasil,
+                com músicas que falam de amor, saudade e alegria. Nossa trajetória
+                começou no interior, conquistando fãs com talento e carisma.
+            </p>
+        </section>
+
+        <section id="agenda">
+            <h2>Agenda de Shows</h2>
+            <ul>
+                <li>22/08 - Festa particular</li>
+                <li>23/08 - Festival de canções</li>
+
+            </ul>
+        </section>
+
+        <section id="contato">
+            <h2>Fale Conosco</h2>
+            <form aria-label="Formulário de contato">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" aria-required="true" />
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" aria-required="true" />
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Os Irmãos. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
